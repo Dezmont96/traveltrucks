@@ -1,0 +1,120 @@
+.container {
+  border: 1px solid var(--gray-light);
+  border-radius: 10px;
+  background-color: var(--white);
+  padding: 44px;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  color: var(--main);
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 18px;
+  background-color: var(--inputs);
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  color: var(--main);
+  outline: none;
+  font-family: inherit;
+}
+
+.textarea {
+  height: 114px;
+  resize: none;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--text);
+  opacity: 0.6;
+}
+
+.submitBtn {
+  margin-top: 24px;
+  width: 160px;
+  align-self: center;
+}
+
+.datePickerWrapper {
+  width: 100%;
+}
+
+.datePickerWrapper :global(.react-datepicker-wrapper) {
+  width: 100%;
+}
+
+.customCalendar {
+  font-family: "Inter", sans-serif !important;
+  border: 1px solid var(--gray-light) !important;
+  border-radius: 12px !important;
+  padding: 16px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.customCalendar :global(.react-datepicker__header) {
+  background-color: white !important;
+  border-bottom: 1px solid var(--gray-light) !important;
+  padding-top: 0 !important;
+}
+
+.customCalendar :global(.react-datepicker__current-month) {
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  margin-bottom: 15px !important;
+}
+
+.customCalendar :global(.react-datepicker__day-name) {
+  color: var(--text) !important;
+  font-weight: 500 !important;
+  width: 32px !important;
+}
+
+.customCalendar :global(.react-datepicker__day) {
+  width: 32px !important;
+  line-height: 32px !important;
+  margin: 2px !important;
+  color: var(--main) !important;
+}
+
+.customCalendar :global(.react-datepicker__day--selected) {
+  background-color: #475467 !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+.customCalendar :global(.react-datepicker__triangle) {
+  transform: translate3d(20px, 0, 0) !important;
+}
+
+.successMessage {
+  margin-top: 16px;
+  padding: 12px;
+  background-color: #e6fcf5;
+  color: #0ca678;
+  border-radius: 8px;
+  text-align: center;
+}

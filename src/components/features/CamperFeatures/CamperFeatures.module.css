@@ -1,0 +1,56 @@
+.container {
+  background-color: var(--inputs);
+  padding: 44px 52px;
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+  min-height: 1px;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 44px;
+}
+
+.detailsSection {
+  width: 100%;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--main);
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.33;
+  color: var(--main);
+}
+
+.value {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.33;
+  color: var(--text);
+  text-align: right;
+}

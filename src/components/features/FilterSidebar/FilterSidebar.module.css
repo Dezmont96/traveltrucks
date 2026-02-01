@@ -1,0 +1,70 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.label {
+  display: block;
+  color: var(--text);
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  height: 56px;
+  padding: 18px 18px 18px 48px;
+  background-color: var(--inputs);
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  color: var(--main);
+  outline: none;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  fill: none;
+  stroke: var(--main);
+  transition: stroke var(--transition);
+}
+
+.input:focus + .inputIcon {
+  stroke: var(--button);
+}
+
+.filtersTitle {
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text);
+  margin-bottom: 32px;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--main);
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px 10px;
+}
+
+.searchBtn {
+  width: 173px;
+}

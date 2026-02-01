@@ -1,0 +1,26 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 100px;
+  background-color: var(--badges);
+  color: var(--main);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  fill: var(--main);
+  stroke: none;
+}
+
+.strokeIcon {
+  fill: none !important;
+  stroke: var(--main) !important;
+  stroke-width: 2px;
+}

@@ -1,0 +1,18 @@
+.catalogPage {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.layout {
+  display: flex;
+  gap: 64px;
+}
+
+.sidebar {
+  width: 360px;
+  flex-shrink: 0;
+}
+
+.content {
+  flex-grow: 1;
+}
